@@ -1,0 +1,18 @@
+# 诊断/验证临时脚本
+diag_win.ps1
+plan_b.ps1
+verify_sb.ps1
+
+# 截图产物
+*.png
+
+# 备份文件
+*.before-*.ps1
+
+# PowerShell / 系统垃圾
+*.log
+Thumbs.db
+desktop.ini
+
+# WorkBuddy 会话数据
+.workbuddy/
